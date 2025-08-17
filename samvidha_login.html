@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Login</title>
+    <style>
+        header{
+            box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.4);
+        }
+        html,body{
+            margin:0;
+            height:100%;
+            display: flex;
+            flex-direction: column;
+        }
+        .container{
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        form{
+            border: none;
+            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            width:40%;
+            padding: 5%;
+            padding-top: 2%;
+            margin:50px auto;
+        }
+        footer{
+            text-align: right;
+            background: #b9b9b9;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="samvidha_logo.png" width="255" height="55">
+    </header>
+    <div class="container">
+    <form>
+        <div style="text-align:center;">
+            <h2 style="color: rgb(8, 69, 160);font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"><u>Samvidha</u></h2>
+            <lable for="uname">Username</lable><br>
+            <input type="text" id="uname" name="uname" placeholder="Enter uesrname" maxlength="10">
+            <br><br>
+            <lable for="pword">Password</lable><br>
+            <input type="password" id="pword" name="pword" placeholder="Enter Password" maxlength="4">
+            <br><br>
+            <a href="#">
+                <button type="submit">Login</button>
+            </a>
+            <br><br>
+            <lable>No Account?</lable>
+            <a href="samvidha_signup.html">
+                <button type="submit">Sign up</button>
+            </a>
+        </div>
+    </form>
+    </div>
+    <footer>
+        <p>&copy;Copyright IARE 2000</p>
+    </footer>
+</body>
+</html>
